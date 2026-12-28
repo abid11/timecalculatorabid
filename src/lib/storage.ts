@@ -3,7 +3,7 @@ import { HISTORY_STORAGE_KEY } from './seo';
 
 export function loadHistory(): HistoryItem[] {
   try {
-    const raw = window.localStorage.getItem(HISTORY_STORAGE_KEY);
+    const raw = (typeof window !== 'undefined' ? window.localStorage.getItem(HISTORY_STORAGE_KEY) : null);
     if (!raw) return [];
     const parsed = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];

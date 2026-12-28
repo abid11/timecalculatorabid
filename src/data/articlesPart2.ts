@@ -9,7 +9,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
       'Quickly convert minutes into hours as both H:M format and decimal hours. Includes the divide-by-60 rule, mental math shortcuts, and a complete reference chart.',
     category: 'Conversions',
     readTime: '5 min read',
-    publishedDate: '2026-12-23',
+    publishedDate: 'December 28, 2026',
     excerpt:
       'Convert any number of minutes—like 95, 135, or 240—into exact hours and minutes or decimal hours with zero guesswork.',
     recommendedMode: 'converter',
@@ -90,7 +90,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
       'Practical guide for freelancers on tracking billable vs non-billable hours, building transparent invoices, avoiding scope creep, and pricing hourly work.',
     category: 'Productivity',
     readTime: '6 min read',
-    publishedDate: '2026-12-23',
+    publishedDate: 'December 27, 2026',
     excerpt:
       'Build lightweight time-tracking habits that protect your margins, stop underbilling small tasks, and produce invoices clients approve immediately.',
     recommendedMode: 'timesheet',
@@ -157,7 +157,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
       'Compare the 12-hour AM/PM clock and 24-hour clock format, clarify the 12:00 AM vs 12:00 PM rule, and convert between formats reliably every time.',
     category: 'Fundamentals',
     readTime: '5 min read',
-    publishedDate: '2026-12-24',
+    publishedDate: 'December 27, 2026',
     excerpt:
       'Eliminate AM/PM mix-ups with flights, shifts, and international schedules using the complete 12-hour to 24-hour conversion table.',
     recommendedMode: 'add-subtract',
@@ -236,7 +236,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
       'Discover exactly how many seconds are in a day (86,400), week (604,800), month, and year—plus why leap years and Daylight Saving Time change the count.',
     category: 'Conversions',
     readTime: '5 min read',
-    publishedDate: '2026-12-25',
+    publishedDate: 'December 27, 2026',
     excerpt:
       'Break down the exact math behind 86,400 seconds per day, see totals up to a full leap year, and learn where astronomical reality bends the calendar.',
     recommendedMode: 'converter',
@@ -313,7 +313,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
       'Learn how to structure a realistic daily schedule using time blocks, buffer intervals, and duration math—without overloading your calendar.',
     category: 'Productivity',
     readTime: '6 min read',
-    publishedDate: '2026-12-26',
+    publishedDate: 'December 27, 2026',
     excerpt:
       'Turn an overwhelming to-do list into a calm, realistic day plan by assigning honest durations, recovery breaks, and overflow buffers.',
     recommendedMode: 'add-subtract',

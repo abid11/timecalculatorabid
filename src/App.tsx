@@ -8,7 +8,7 @@ import { PrivacyPage } from './pages/PrivacyPage';
 import { ContactPage } from './pages/ContactPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
-export default function App() {
+export default function App({ initialPath }: { initialPath?: string } = {}) {
   const { pathname, search } = useLocationRoute();
 
   let content;

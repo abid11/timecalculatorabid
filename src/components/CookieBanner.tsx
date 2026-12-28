@@ -15,7 +15,7 @@ export function CookieBanner({ forceOpen = false, onClose }: CookieBannerProps) 
 
   useEffect(() => {
     try {
-      const saved = window.localStorage.getItem(CONSENT_STORAGE_KEY);
+      const saved = (typeof window !== 'undefined' ? window.localStorage.getItem(CONSENT_STORAGE_KEY) : null);
       if (saved === 'accepted' || saved === 'rejected') {
         setConsent(saved);
       }

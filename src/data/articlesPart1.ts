@@ -9,7 +9,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
       'Learn step-by-step how to calculate elapsed time between two clock times, handle borrowing minutes, overnight shifts past midnight, and multi-day date spans.',
     category: 'Fundamentals',
     readTime: '5 min read',
-    publishedDate: '2026-12-20',
+    publishedDate: 'December 28, 2026',
     excerpt:
       'A straightforward method for subtracting a start time from an end time, handling base-60 borrowing, crossing midnight, and converting the answer to decimal hours.',
     recommendedMode: 'duration',
@@ -95,7 +95,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
       'Master adding and subtracting hours, minutes, and seconds using base-60 carrying rules, with worked examples for timesheets, travel, and scheduling.',
     category: 'Fundamentals',
     readTime: '5 min read',
-    publishedDate: '2026-12-20',
+    publishedDate: 'December 27, 2026',
     excerpt:
       'Learn the carry-over rule for base-60 time addition so totals like 1:45 + 2:30 always land cleanly at 4:15 instead of 3:75.',
     recommendedMode: 'timesheet',
@@ -177,7 +177,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
       'Understand what decimal hours are, why payroll and invoicing systems require them, and how to convert H:M:S times into accurate decimal figures.',
     category: 'Payroll & Work',
     readTime: '6 min read',
-    publishedDate: '2026-12-21',
+    publishedDate: 'December 27, 2026',
     excerpt:
       'Stop multiplying wages by clock notation like 8.30. Learn why 8 hours 30 minutes is 8.50 decimal hours and grab the quick conversion formula.',
     recommendedMode: 'converter',
@@ -261,7 +261,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
       'Step-by-step guide to calculating daily and weekly work hours, subtracting unpaid lunch breaks, handling split shifts, and converting totals for payroll.',
     category: 'Payroll & Work',
     readTime: '6 min read',
-    publishedDate: '2026-12-22',
+    publishedDate: 'December 27, 2026',
     excerpt:
       'Calculate net payable hours from clock-in and clock-out punches while deducting unpaid meal breaks and spotting weekly overtime early.',
     recommendedMode: 'timesheet',
@@ -340,7 +340,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
       'Learn how time-and-a-half (1.5x) overtime pay works, how to calculate regular vs overtime hours, and worked examples for hourly and tipped paychecks.',
     category: 'Payroll & Work',
     readTime: '5 min read',
-    publishedDate: '2026-12-22',
+    publishedDate: 'December 27, 2026',
     excerpt:
       'Understand the exact 1.5x multiplier formula, split a 45-hour week into regular and overtime earnings, and verify your paycheck totals.',
     recommendedMode: 'timesheet',
